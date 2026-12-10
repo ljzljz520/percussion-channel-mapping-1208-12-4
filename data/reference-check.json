@@ -1,0 +1,55 @@
+{
+  "ok": true,
+  "paper": {
+    "dots": 90,
+    "expected": 90,
+    "mismatches": [],
+    "extraSeqs": [],
+    "ok": true
+  },
+  "live": {
+    "sampleRate": 44100,
+    "widePeaks": 174,
+    "clusters": 174,
+    "expectedUniqueTimes": 89,
+    "bandThreshold": {
+      "A": 0.03696,
+      "B": 0.00695
+    },
+    "hitsMatched": 90,
+    "totalHits": 90,
+    "floorRms": 0.0,
+    "failures": [],
+    "ok": true
+  },
+  "tracks": {
+    "A": {
+      "drum": "A",
+      "sampleRate": 44100,
+      "band": "low",
+      "expected": 44,
+      "candidatePeaks": 44,
+      "matched": 44,
+      "extraPeaks": 0,
+      "extraTimesMs": [],
+      "maxDistMs": 22.4,
+      "minHitScore": 0.18084,
+      "detectBar": 0.14467,
+      "ok": true
+    },
+    "B": {
+      "drum": "B",
+      "sampleRate": 44100,
+      "band": "high",
+      "expected": 46,
+      "candidatePeaks": 46,
+      "matched": 46,
+      "extraPeaks": 0,
+      "extraTimesMs": [],
+      "maxDistMs": 5.0,
+      "minHitScore": 0.04803,
+      "detectBar": 0.03842,
+      "ok": true
+    }
+  }
+}

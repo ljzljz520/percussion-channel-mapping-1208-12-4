@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1908" height="776" viewBox="0 0 1908 776" font-family="Noto Sans CJK SC, WenQuanYi Zen Hei, Microsoft YaHei, PingFang SC, sans-serif">
+<rect width="1908" height="776" fill="#fbf7ef"/>
+<text x="132" y="46" font-size="30" font-weight="700" fill="#1f2733">合奏台 · 纸谱打点（鼓手记录独立制图）</text>
+<text x="132" y="78" font-size="16" fill="#51606f">BPM 120　拍格 = 四分音符 500 ms　共用音号 60　共 90 锤 / 8 次换鼓切换</text>
+<circle cx="1578" cy="40" r="10" fill="#e85d4a" stroke="#fff" stroke-width="2"/>
+<text x="1594" y="46" font-size="17" fill="#1f2733">鼓 A</text>
+<circle cx="1728" cy="40" r="10" fill="#2fb6c9" stroke="#fff" stroke-width="2"/>
+<text x="1744" y="46" font-size="17" fill="#1f2733">鼓 B</text>
+<line x1="324" y1="122" x2="324" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="324,104 315,122 333,122" fill="#d99a2b"/>
+<text x="324" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S1</text>
+<line x1="516" y1="122" x2="516" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="516,104 507,122 525,122" fill="#d99a2b"/>
+<text x="516" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S2</text>
+<line x1="708" y1="122" x2="708" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="708,104 699,122 717,122" fill="#d99a2b"/>
+<text x="708" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S3</text>
+<line x1="900" y1="122" x2="900" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="900,104 891,122 909,122" fill="#d99a2b"/>
+<text x="900" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S4</text>
+<line x1="1092" y1="122" x2="1092" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="1092,104 1083,122 1101,122" fill="#d99a2b"/>
+<text x="1092" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S5</text>
+<line x1="1284" y1="122" x2="1284" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="1284,104 1275,122 1293,122" fill="#d99a2b"/>
+<text x="1284" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S6</text>
+<line x1="1476" y1="122" x2="1476" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="1476,104 1467,122 1485,122" fill="#d99a2b"/>
+<text x="1476" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S7</text>
+<line x1="1668" y1="122" x2="1668" y2="638" stroke="#d99a2b" stroke-width="1.6" stroke-dasharray="6 5" opacity="0.85"/>
+<polygon points="1668,104 1659,122 1677,122" fill="#d99a2b"/>
+<text x="1668" y="98" font-size="13" font-weight="700" fill="#8a5d12" text-anchor="middle">S8</text>
+<line x1="132" y1="148" x2="132" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="135" y="140" font-size="12" fill="#6b7888">第 1 小节</text>
+<line x1="156" y1="148" x2="156" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="180" y1="148" x2="180" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="204" y1="148" x2="204" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="228" y1="148" x2="228" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="231" y="140" font-size="12" fill="#6b7888">第 2 小节</text>
+<line x1="252" y1="148" x2="252" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="276" y1="148" x2="276" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="300" y1="148" x2="300" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="324" y1="148" x2="324" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="327" y="140" font-size="12" fill="#6b7888">第 3 小节</text>
+<line x1="348" y1="148" x2="348" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="372" y1="148" x2="372" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="396" y1="148" x2="396" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="420" y1="148" x2="420" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="423" y="140" font-size="12" fill="#6b7888">第 4 小节</text>
+<line x1="444" y1="148" x2="444" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="468" y1="148" x2="468" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="492" y1="148" x2="492" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="516" y1="148" x2="516" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="519" y="140" font-size="12" fill="#6b7888">第 5 小节</text>
+<line x1="540" y1="148" x2="540" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="564" y1="148" x2="564" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="588" y1="148" x2="588" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="612" y1="148" x2="612" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="615" y="140" font-size="12" fill="#6b7888">第 6 小节</text>
+<line x1="636" y1="148" x2="636" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="660" y1="148" x2="660" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="684" y1="148" x2="684" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="708" y1="148" x2="708" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="711" y="140" font-size="12" fill="#6b7888">第 7 小节</text>
+<line x1="732" y1="148" x2="732" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="756" y1="148" x2="756" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="780" y1="148" x2="780" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="804" y1="148" x2="804" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="807" y="140" font-size="12" fill="#6b7888">第 8 小节</text>
+<line x1="828" y1="148" x2="828" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="852" y1="148" x2="852" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="876" y1="148" x2="876" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="900" y1="148" x2="900" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="903" y="140" font-size="12" fill="#6b7888">第 9 小节</text>
+<line x1="924" y1="148" x2="924" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="948" y1="148" x2="948" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="972" y1="148" x2="972" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="996" y1="148" x2="996" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="999" y="140" font-size="12" fill="#6b7888">第 10 小节</text>
+<line x1="1020" y1="148" x2="1020" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1044" y1="148" x2="1044" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1068" y1="148" x2="1068" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1092" y1="148" x2="1092" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1095" y="140" font-size="12" fill="#6b7888">第 11 小节</text>
+<line x1="1116" y1="148" x2="1116" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1140" y1="148" x2="1140" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1164" y1="148" x2="1164" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1188" y1="148" x2="1188" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1191" y="140" font-size="12" fill="#6b7888">第 12 小节</text>
+<line x1="1212" y1="148" x2="1212" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1236" y1="148" x2="1236" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1260" y1="148" x2="1260" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1284" y1="148" x2="1284" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1287" y="140" font-size="12" fill="#6b7888">第 13 小节</text>
+<line x1="1308" y1="148" x2="1308" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1332" y1="148" x2="1332" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1356" y1="148" x2="1356" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1380" y1="148" x2="1380" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1383" y="140" font-size="12" fill="#6b7888">第 14 小节</text>
+<line x1="1404" y1="148" x2="1404" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1428" y1="148" x2="1428" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1452" y1="148" x2="1452" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1476" y1="148" x2="1476" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1479" y="140" font-size="12" fill="#6b7888">第 15 小节</text>
+<line x1="1500" y1="148" x2="1500" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1524" y1="148" x2="1524" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1548" y1="148" x2="1548" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1572" y1="148" x2="1572" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1575" y="140" font-size="12" fill="#6b7888">第 16 小节</text>
+<line x1="1596" y1="148" x2="1596" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1620" y1="148" x2="1620" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1644" y1="148" x2="1644" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1668" y1="148" x2="1668" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1671" y="140" font-size="12" fill="#6b7888">第 17 小节</text>
+<line x1="1692" y1="148" x2="1692" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1716" y1="148" x2="1716" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1740" y1="148" x2="1740" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1764" y1="148" x2="1764" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<text x="1767" y="140" font-size="12" fill="#6b7888">第 18 小节</text>
+<line x1="1788" y1="148" x2="1788" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1812" y1="148" x2="1812" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1836" y1="148" x2="1836" y2="634" stroke="#d8dee9" stroke-width="0.7"  opacity="0.7"/>
+<line x1="1860" y1="148" x2="1860" y2="634" stroke="#9aa7b8" stroke-width="1.4" />
+<line x1="144.0" y1="170" x2="144.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="168.0" y1="170" x2="168.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="192.0" y1="170" x2="192.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="216.0" y1="170" x2="216.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="240.0" y1="170" x2="240.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="264.0" y1="170" x2="264.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="288.0" y1="170" x2="288.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="312.0" y1="170" x2="312.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="336.0" y1="170" x2="336.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="360.0" y1="170" x2="360.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="384.0" y1="170" x2="384.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="408.0" y1="170" x2="408.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="432.0" y1="170" x2="432.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="456.0" y1="170" x2="456.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="480.0" y1="170" x2="480.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="504.0" y1="170" x2="504.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="528.0" y1="170" x2="528.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="552.0" y1="170" x2="552.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="576.0" y1="170" x2="576.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="600.0" y1="170" x2="600.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="624.0" y1="170" x2="624.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="648.0" y1="170" x2="648.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="672.0" y1="170" x2="672.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="696.0" y1="170" x2="696.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="720.0" y1="170" x2="720.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="744.0" y1="170" x2="744.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="768.0" y1="170" x2="768.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="792.0" y1="170" x2="792.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="816.0" y1="170" x2="816.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="840.0" y1="170" x2="840.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="864.0" y1="170" x2="864.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="888.0" y1="170" x2="888.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="912.0" y1="170" x2="912.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="936.0" y1="170" x2="936.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="960.0" y1="170" x2="960.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="984.0" y1="170" x2="984.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1008.0" y1="170" x2="1008.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1032.0" y1="170" x2="1032.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1056.0" y1="170" x2="1056.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1080.0" y1="170" x2="1080.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1104.0" y1="170" x2="1104.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1128.0" y1="170" x2="1128.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1152.0" y1="170" x2="1152.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1176.0" y1="170" x2="1176.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1200.0" y1="170" x2="1200.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1224.0" y1="170" x2="1224.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1248.0" y1="170" x2="1248.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1272.0" y1="170" x2="1272.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1296.0" y1="170" x2="1296.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1320.0" y1="170" x2="1320.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1344.0" y1="170" x2="1344.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1368.0" y1="170" x2="1368.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1392.0" y1="170" x2="1392.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1416.0" y1="170" x2="1416.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1440.0" y1="170" x2="1440.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1464.0" y1="170" x2="1464.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1488.0" y1="170" x2="1488.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1512.0" y1="170" x2="1512.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1536.0" y1="170" x2="1536.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1560.0" y1="170" x2="1560.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1584.0" y1="170" x2="1584.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1608.0" y1="170" x2="1608.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1632.0" y1="170" x2="1632.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1656.0" y1="170" x2="1656.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1680.0" y1="170" x2="1680.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1704.0" y1="170" x2="1704.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1728.0" y1="170" x2="1728.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1752.0" y1="170" x2="1752.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1776.0" y1="170" x2="1776.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1800.0" y1="170" x2="1800.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1824.0" y1="170" x2="1824.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<line x1="1848.0" y1="170" x2="1848.0" y2="620" stroke="#e7ebf1" stroke-width="0.6"/>
+<rect x="132" y="170" width="1728" height="190" rx="14" fill="#ffffff" stroke="#d8dee9" stroke-width="1.5"/>
+<rect x="132" y="170" width="10" height="190" rx="5" fill="#e85d4a"/>
+<text x="114" y="259" font-size="26" font-weight="700" fill="#e85d4a" text-anchor="end">鼓 A</text>
+<text x="114" y="287" font-size="13" fill="#6b7888" text-anchor="end">实体鼓道</text>
+<rect x="132" y="430" width="1728" height="190" rx="14" fill="#ffffff" stroke="#d8dee9" stroke-width="1.5"/>
+<rect x="132" y="430" width="10" height="190" rx="5" fill="#2fb6c9"/>
+<text x="114" y="519" font-size="26" font-weight="700" fill="#2fb6c9" text-anchor="end">鼓 B</text>
+<text x="114" y="547" font-size="13" fill="#6b7888" text-anchor="end">实体鼓道</text>
+<rect x="334" y="650" width="1240" height="46" rx="10" fill="#fff4e0" stroke="#d99a2b" stroke-width="1.6"/>
+<text x="954" y="680" font-size="17" font-weight="700" fill="#8a5d12" text-anchor="middle">双锤陷阱 #40(旧映射→鼓B) 与 #41(新映射→鼓A) 同时标 16000ms / 音号 60 / 通道 0 —— 同刻同音同通道，按闭合前后生效映射分鼓</text>
+<line x1="900" y1="640" x2="900" y2="650" stroke="#d99a2b" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.9"/>
+<circle class="dot" data-seq="1" data-drum="A" data-beat="0" data-ts="0" data-channel="0" data-epoch="1" cx="132.00" cy="265.00" r="10.98" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#1 鼓A 0ms 音60 通道0 力度101 E1</title></circle>
+<circle class="dot" data-seq="2" data-drum="B" data-beat="0.5" data-ts="250" data-channel="1" data-epoch="1" cx="144.00" cy="535.00" r="10.23" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#2 鼓B 250ms 音60 通道1 力度82 E1</title></circle>
+<circle class="dot" data-seq="3" data-drum="A" data-beat="1.5" data-ts="750" data-channel="0" data-epoch="1" cx="168.00" cy="255.00" r="11.65" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#3 鼓A 750ms 音60 通道0 力度118 E1</title></circle>
+<circle class="dot" data-seq="4" data-drum="B" data-beat="2" data-ts="1000" data-channel="1" data-epoch="1" cx="180.00" cy="525.00" r="10.90" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#4 鼓B 1000ms 音60 通道1 力度99 E1</title></circle>
+<circle class="dot" data-seq="5" data-drum="B" data-beat="2.5" data-ts="1250" data-channel="1" data-epoch="1" cx="192.00" cy="535.00" r="10.15" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#5 鼓B 1250ms 音60 通道1 力度80 E1</title></circle>
+<circle class="dot" data-seq="6" data-drum="A" data-beat="3.5" data-ts="1750" data-channel="0" data-epoch="1" cx="216.00" cy="255.00" r="11.57" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#6 鼓A 1750ms 音60 通道0 力度116 E1</title></circle>
+<circle class="dot" data-seq="7" data-drum="B" data-beat="4" data-ts="2000" data-channel="1" data-epoch="1" cx="228.00" cy="525.00" r="10.82" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#7 鼓B 2000ms 音60 通道1 力度97 E1</title></circle>
+<circle class="dot" data-seq="8" data-drum="A" data-beat="5" data-ts="2500" data-channel="0" data-epoch="1" cx="252.00" cy="275.00" r="10.07" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#8 鼓A 2500ms 音60 通道0 力度78 E1</title></circle>
+<circle class="dot" data-seq="9" data-drum="A" data-beat="6" data-ts="3000" data-channel="0" data-epoch="1" cx="276.00" cy="255.00" r="11.49" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#9 鼓A 3000ms 音60 通道0 力度114 E1</title></circle>
+<circle class="dot" data-seq="10" data-drum="B" data-beat="7" data-ts="3500" data-channel="1" data-epoch="1" cx="300.00" cy="525.00" r="10.74" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#10 鼓B 3500ms 音60 通道1 力度95 E1</title></circle>
+<circle class="dot" data-seq="11" data-drum="B" data-beat="8" data-ts="4000" data-channel="0" data-epoch="2" cx="324.00" cy="535.00" r="10.07" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#11 鼓B 4000ms 音60 通道0 力度78 E2</title></circle>
+<circle class="dot" data-seq="12" data-drum="A" data-beat="8.5" data-ts="4250" data-channel="1" data-epoch="2" cx="336.00" cy="255.00" r="11.49" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#12 鼓A 4250ms 音60 通道1 力度114 E2</title></circle>
+<circle class="dot" data-seq="13" data-drum="B" data-beat="9.5" data-ts="4750" data-channel="0" data-epoch="2" cx="360.00" cy="525.00" r="10.74" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#13 鼓B 4750ms 音60 通道0 力度95 E2</title></circle>
+<circle class="dot" data-seq="14" data-drum="A" data-beat="10" data-ts="5000" data-channel="1" data-epoch="2" cx="372.00" cy="275.00" r="9.99" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#14 鼓A 5000ms 音60 通道1 力度76 E2</title></circle>
+<circle class="dot" data-seq="15" data-drum="A" data-beat="10.5" data-ts="5250" data-channel="1" data-epoch="2" cx="384.00" cy="255.00" r="11.41" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#15 鼓A 5250ms 音60 通道1 力度112 E2</title></circle>
+<circle class="dot" data-seq="16" data-drum="B" data-beat="11.5" data-ts="5750" data-channel="0" data-epoch="2" cx="408.00" cy="525.00" r="10.66" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#16 鼓B 5750ms 音60 通道0 力度93 E2</title></circle>
+<circle class="dot" data-seq="17" data-drum="A" data-beat="12" data-ts="6000" data-channel="1" data-epoch="2" cx="420.00" cy="275.00" r="9.91" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#17 鼓A 6000ms 音60 通道1 力度74 E2</title></circle>
+<circle class="dot" data-seq="18" data-drum="B" data-beat="13" data-ts="6500" data-channel="0" data-epoch="2" cx="444.00" cy="515.00" r="11.33" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#18 鼓B 6500ms 音60 通道0 力度110 E2</title></circle>
+<circle class="dot" data-seq="19" data-drum="B" data-beat="14" data-ts="7000" data-channel="0" data-epoch="2" cx="468.00" cy="525.00" r="10.58" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#19 鼓B 7000ms 音60 通道0 力度91 E2</title></circle>
+<circle class="dot" data-seq="20" data-drum="A" data-beat="15" data-ts="7500" data-channel="1" data-epoch="2" cx="492.00" cy="275.00" r="9.83" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#20 鼓A 7500ms 音60 通道1 力度72 E2</title></circle>
+<circle class="dot" data-seq="21" data-drum="A" data-beat="16" data-ts="8000" data-channel="0" data-epoch="3" cx="516.00" cy="255.00" r="11.33" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#21 鼓A 8000ms 音60 通道0 力度110 E3</title></circle>
+<circle class="dot" data-seq="22" data-drum="B" data-beat="16.5" data-ts="8250" data-channel="1" data-epoch="3" cx="528.00" cy="525.00" r="10.58" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#22 鼓B 8250ms 音60 通道1 力度91 E3</title></circle>
+<circle class="dot" data-seq="23" data-drum="A" data-beat="17.5" data-ts="8750" data-channel="0" data-epoch="3" cx="552.00" cy="275.00" r="9.83" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#23 鼓A 8750ms 音60 通道0 力度72 E3</title></circle>
+<circle class="dot" data-seq="24" data-drum="B" data-beat="18" data-ts="9000" data-channel="1" data-epoch="3" cx="564.00" cy="515.00" r="11.25" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#24 鼓B 9000ms 音60 通道1 力度108 E3</title></circle>
+<circle class="dot" data-seq="25" data-drum="B" data-beat="18.5" data-ts="9250" data-channel="1" data-epoch="3" cx="576.00" cy="525.00" r="10.50" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#25 鼓B 9250ms 音60 通道1 力度89 E3</title></circle>
+<circle class="dot" data-seq="26" data-drum="A" data-beat="19.5" data-ts="9750" data-channel="0" data-epoch="3" cx="600.00" cy="275.00" r="11.92" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#26 鼓A 9750ms 音60 通道0 力度125 E3</title></circle>
+<circle class="dot" data-seq="27" data-drum="B" data-beat="20" data-ts="10000" data-channel="1" data-epoch="3" cx="612.00" cy="515.00" r="11.17" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#27 鼓B 10000ms 音60 通道1 力度106 E3</title></circle>
+<circle class="dot" data-seq="28" data-drum="A" data-beat="21" data-ts="10500" data-channel="0" data-epoch="3" cx="636.00" cy="265.00" r="10.43" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#28 鼓A 10500ms 音60 通道0 力度87 E3</title></circle>
+<circle class="dot" data-seq="29" data-drum="A" data-beat="22" data-ts="11000" data-channel="0" data-epoch="3" cx="660.00" cy="275.00" r="11.84" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#29 鼓A 11000ms 音60 通道0 力度123 E3</title></circle>
+<circle class="dot" data-seq="30" data-drum="B" data-beat="23" data-ts="11500" data-channel="1" data-epoch="3" cx="684.00" cy="515.00" r="11.09" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#30 鼓B 11500ms 音60 通道1 力度104 E3</title></circle>
+<circle class="dot" data-seq="31" data-drum="B" data-beat="24" data-ts="12000" data-channel="0" data-epoch="4" cx="708.00" cy="525.00" r="10.43" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#31 鼓B 12000ms 音60 通道0 力度87 E4</title></circle>
+<circle class="dot" data-seq="32" data-drum="A" data-beat="24.5" data-ts="12250" data-channel="1" data-epoch="4" cx="720.00" cy="275.00" r="11.84" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#32 鼓A 12250ms 音60 通道1 力度123 E4</title></circle>
+<circle class="dot" data-seq="33" data-drum="B" data-beat="25.5" data-ts="12750" data-channel="0" data-epoch="4" cx="744.00" cy="515.00" r="11.09" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#33 鼓B 12750ms 音60 通道0 力度104 E4</title></circle>
+<circle class="dot" data-seq="34" data-drum="A" data-beat="26" data-ts="13000" data-channel="1" data-epoch="4" cx="756.00" cy="265.00" r="10.35" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#34 鼓A 13000ms 音60 通道1 力度85 E4</title></circle>
+<circle class="dot" data-seq="35" data-drum="A" data-beat="26.5" data-ts="13250" data-channel="1" data-epoch="4" cx="768.00" cy="275.00" r="11.76" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#35 鼓A 13250ms 音60 通道1 力度121 E4</title></circle>
+<circle class="dot" data-seq="36" data-drum="B" data-beat="27.5" data-ts="13750" data-channel="0" data-epoch="4" cx="792.00" cy="515.00" r="11.02" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#36 鼓B 13750ms 音60 通道0 力度102 E4</title></circle>
+<circle class="dot" data-seq="37" data-drum="A" data-beat="28" data-ts="14000" data-channel="1" data-epoch="4" cx="804.00" cy="265.00" r="10.27" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#37 鼓A 14000ms 音60 通道1 力度83 E4</title></circle>
+<circle class="dot" data-seq="38" data-drum="B" data-beat="29" data-ts="14500" data-channel="0" data-epoch="4" cx="828.00" cy="535.00" r="11.69" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#38 鼓B 14500ms 音60 通道0 力度119 E4</title></circle>
+<circle class="dot" data-seq="39" data-drum="B" data-beat="30" data-ts="15000" data-channel="0" data-epoch="4" cx="852.00" cy="515.00" r="10.94" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#39 鼓B 15000ms 音60 通道0 力度100 E4</title></circle>
+<circle cx="900" cy="525" r="18.330708661417322" fill="none" stroke="#d99a2b" stroke-width="2.5"/>
+<circle class="dot" data-seq="40" data-drum="B" data-beat="32" data-ts="16000" data-channel="0" data-epoch="4" cx="900.00" cy="525.00" r="11.33" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#40 鼓B 16000ms 音60 通道0 力度110 E4</title></circle>
+<circle cx="900" cy="275" r="18.330708661417322" fill="none" stroke="#d99a2b" stroke-width="2.5"/>
+<circle class="dot" data-seq="41" data-drum="A" data-beat="32" data-ts="16000" data-channel="0" data-epoch="5" cx="900.00" cy="275.00" r="11.33" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#41 鼓A 16000ms 音60 通道0 力度110 E5</title></circle>
+<circle class="dot" data-seq="42" data-drum="B" data-beat="32.5" data-ts="16250" data-channel="1" data-epoch="5" cx="912.00" cy="515.00" r="10.94" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#42 鼓B 16250ms 音60 通道1 力度100 E5</title></circle>
+<circle class="dot" data-seq="43" data-drum="A" data-beat="33.5" data-ts="16750" data-channel="0" data-epoch="5" cx="936.00" cy="265.00" r="10.19" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#43 鼓A 16750ms 音60 通道0 力度81 E5</title></circle>
+<circle class="dot" data-seq="44" data-drum="B" data-beat="34" data-ts="17000" data-channel="1" data-epoch="5" cx="948.00" cy="535.00" r="11.61" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#44 鼓B 17000ms 音60 通道1 力度117 E5</title></circle>
+<circle class="dot" data-seq="45" data-drum="B" data-beat="34.5" data-ts="17250" data-channel="1" data-epoch="5" cx="960.00" cy="515.00" r="10.86" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#45 鼓B 17250ms 音60 通道1 力度98 E5</title></circle>
+<circle class="dot" data-seq="46" data-drum="A" data-beat="35.5" data-ts="17750" data-channel="0" data-epoch="5" cx="984.00" cy="265.00" r="10.11" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#46 鼓A 17750ms 音60 通道0 力度79 E5</title></circle>
+<circle class="dot" data-seq="47" data-drum="B" data-beat="36" data-ts="18000" data-channel="1" data-epoch="5" cx="996.00" cy="535.00" r="11.53" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#47 鼓B 18000ms 音60 通道1 力度115 E5</title></circle>
+<circle class="dot" data-seq="48" data-drum="A" data-beat="37" data-ts="18500" data-channel="0" data-epoch="5" cx="1020.00" cy="255.00" r="10.78" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#48 鼓A 18500ms 音60 通道0 力度96 E5</title></circle>
+<circle class="dot" data-seq="49" data-drum="A" data-beat="38" data-ts="19000" data-channel="0" data-epoch="5" cx="1044.00" cy="265.00" r="10.03" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#49 鼓A 19000ms 音60 通道0 力度77 E5</title></circle>
+<circle class="dot" data-seq="50" data-drum="B" data-beat="39" data-ts="19500" data-channel="1" data-epoch="5" cx="1068.00" cy="535.00" r="11.45" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#50 鼓B 19500ms 音60 通道1 力度113 E5</title></circle>
+<circle class="dot" data-seq="51" data-drum="B" data-beat="40" data-ts="20000" data-channel="0" data-epoch="6" cx="1092.00" cy="515.00" r="10.78" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#51 鼓B 20000ms 音60 通道0 力度96 E6</title></circle>
+<circle class="dot" data-seq="52" data-drum="A" data-beat="40.5" data-ts="20250" data-channel="1" data-epoch="6" cx="1104.00" cy="265.00" r="10.03" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#52 鼓A 20250ms 音60 通道1 力度77 E6</title></circle>
+<circle class="dot" data-seq="53" data-drum="B" data-beat="41.5" data-ts="20750" data-channel="0" data-epoch="6" cx="1128.00" cy="535.00" r="11.45" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#53 鼓B 20750ms 音60 通道0 力度113 E6</title></circle>
+<circle class="dot" data-seq="54" data-drum="A" data-beat="42" data-ts="21000" data-channel="1" data-epoch="6" cx="1140.00" cy="255.00" r="10.70" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#54 鼓A 21000ms 音60 通道1 力度94 E6</title></circle>
+<circle class="dot" data-seq="55" data-drum="A" data-beat="42.5" data-ts="21250" data-channel="1" data-epoch="6" cx="1152.00" cy="265.00" r="9.95" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#55 鼓A 21250ms 音60 通道1 力度75 E6</title></circle>
+<circle class="dot" data-seq="56" data-drum="B" data-beat="43.5" data-ts="21750" data-channel="0" data-epoch="6" cx="1176.00" cy="535.00" r="11.37" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#56 鼓B 21750ms 音60 通道0 力度111 E6</title></circle>
+<circle class="dot" data-seq="57" data-drum="A" data-beat="44" data-ts="22000" data-channel="1" data-epoch="6" cx="1188.00" cy="255.00" r="10.62" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#57 鼓A 22000ms 音60 通道1 力度92 E6</title></circle>
+<circle class="dot" data-seq="58" data-drum="B" data-beat="45" data-ts="22500" data-channel="0" data-epoch="6" cx="1212.00" cy="525.00" r="9.87" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#58 鼓B 22500ms 音60 通道0 力度73 E6</title></circle>
+<circle class="dot" data-seq="59" data-drum="B" data-beat="46" data-ts="23000" data-channel="0" data-epoch="6" cx="1236.00" cy="535.00" r="11.29" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#59 鼓B 23000ms 音60 通道0 力度109 E6</title></circle>
+<circle class="dot" data-seq="60" data-drum="A" data-beat="47" data-ts="23500" data-channel="1" data-epoch="6" cx="1260.00" cy="255.00" r="10.54" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#60 鼓A 23500ms 音60 通道1 力度90 E6</title></circle>
+<circle class="dot" data-seq="61" data-drum="A" data-beat="48" data-ts="24000" data-channel="0" data-epoch="7" cx="1284.00" cy="265.00" r="9.87" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#61 鼓A 24000ms 音60 通道0 力度73 E7</title></circle>
+<circle class="dot" data-seq="62" data-drum="B" data-beat="48.5" data-ts="24250" data-channel="1" data-epoch="7" cx="1296.00" cy="535.00" r="11.29" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#62 鼓B 24250ms 音60 通道1 力度109 E7</title></circle>
+<circle class="dot" data-seq="63" data-drum="A" data-beat="49.5" data-ts="24750" data-channel="0" data-epoch="7" cx="1320.00" cy="255.00" r="10.54" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#63 鼓A 24750ms 音60 通道0 力度90 E7</title></circle>
+<circle class="dot" data-seq="64" data-drum="B" data-beat="50" data-ts="25000" data-channel="1" data-epoch="7" cx="1332.00" cy="525.00" r="11.96" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#64 鼓B 25000ms 音60 通道1 力度126 E7</title></circle>
+<circle class="dot" data-seq="65" data-drum="B" data-beat="50.5" data-ts="25250" data-channel="1" data-epoch="7" cx="1344.00" cy="535.00" r="11.21" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#65 鼓B 25250ms 音60 通道1 力度107 E7</title></circle>
+<circle class="dot" data-seq="66" data-drum="A" data-beat="51.5" data-ts="25750" data-channel="0" data-epoch="7" cx="1368.00" cy="255.00" r="10.46" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#66 鼓A 25750ms 音60 通道0 力度88 E7</title></circle>
+<circle class="dot" data-seq="67" data-drum="B" data-beat="52" data-ts="26000" data-channel="1" data-epoch="7" cx="1380.00" cy="525.00" r="11.88" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#67 鼓B 26000ms 音60 通道1 力度124 E7</title></circle>
+<circle class="dot" data-seq="68" data-drum="A" data-beat="53" data-ts="26500" data-channel="0" data-epoch="7" cx="1404.00" cy="275.00" r="11.13" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#68 鼓A 26500ms 音60 通道0 力度105 E7</title></circle>
+<circle class="dot" data-seq="69" data-drum="A" data-beat="54" data-ts="27000" data-channel="0" data-epoch="7" cx="1428.00" cy="255.00" r="10.39" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#69 鼓A 27000ms 音60 通道0 力度86 E7</title></circle>
+<circle class="dot" data-seq="70" data-drum="B" data-beat="55" data-ts="27500" data-channel="1" data-epoch="7" cx="1452.00" cy="525.00" r="11.80" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#70 鼓B 27500ms 音60 通道1 力度122 E7</title></circle>
+<circle class="dot" data-seq="71" data-drum="B" data-beat="56" data-ts="28000" data-channel="0" data-epoch="8" cx="1476.00" cy="535.00" r="11.13" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#71 鼓B 28000ms 音60 通道0 力度105 E8</title></circle>
+<circle class="dot" data-seq="72" data-drum="A" data-beat="56.5" data-ts="28250" data-channel="1" data-epoch="8" cx="1488.00" cy="255.00" r="10.39" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#72 鼓A 28250ms 音60 通道1 力度86 E8</title></circle>
+<circle class="dot" data-seq="73" data-drum="B" data-beat="57.5" data-ts="28750" data-channel="0" data-epoch="8" cx="1512.00" cy="525.00" r="11.80" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#73 鼓B 28750ms 音60 通道0 力度122 E8</title></circle>
+<circle class="dot" data-seq="74" data-drum="A" data-beat="58" data-ts="29000" data-channel="1" data-epoch="8" cx="1524.00" cy="275.00" r="11.06" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#74 鼓A 29000ms 音60 通道1 力度103 E8</title></circle>
+<circle class="dot" data-seq="75" data-drum="A" data-beat="58.5" data-ts="29250" data-channel="1" data-epoch="8" cx="1536.00" cy="255.00" r="10.31" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#75 鼓A 29250ms 音60 通道1 力度84 E8</title></circle>
+<circle class="dot" data-seq="76" data-drum="B" data-beat="59.5" data-ts="29750" data-channel="0" data-epoch="8" cx="1560.00" cy="525.00" r="11.72" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#76 鼓B 29750ms 音60 通道0 力度120 E8</title></circle>
+<circle class="dot" data-seq="77" data-drum="A" data-beat="60" data-ts="30000" data-channel="1" data-epoch="8" cx="1572.00" cy="275.00" r="10.98" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#77 鼓A 30000ms 音60 通道1 力度101 E8</title></circle>
+<circle class="dot" data-seq="78" data-drum="B" data-beat="61" data-ts="30500" data-channel="0" data-epoch="8" cx="1596.00" cy="515.00" r="10.23" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#78 鼓B 30500ms 音60 通道0 力度82 E8</title></circle>
+<circle class="dot" data-seq="79" data-drum="B" data-beat="62" data-ts="31000" data-channel="0" data-epoch="8" cx="1620.00" cy="525.00" r="11.65" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#79 鼓B 31000ms 音60 通道0 力度118 E8</title></circle>
+<circle class="dot" data-seq="80" data-drum="A" data-beat="63" data-ts="31500" data-channel="1" data-epoch="8" cx="1644.00" cy="275.00" r="10.90" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#80 鼓A 31500ms 音60 通道1 力度99 E8</title></circle>
+<circle class="dot" data-seq="81" data-drum="A" data-beat="64" data-ts="32000" data-channel="0" data-epoch="9" cx="1668.00" cy="255.00" r="10.23" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#81 鼓A 32000ms 音60 通道0 力度82 E9</title></circle>
+<circle class="dot" data-seq="82" data-drum="B" data-beat="64.5" data-ts="32250" data-channel="1" data-epoch="9" cx="1680.00" cy="525.00" r="11.65" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#82 鼓B 32250ms 音60 通道1 力度118 E9</title></circle>
+<circle class="dot" data-seq="83" data-drum="A" data-beat="65.5" data-ts="32750" data-channel="0" data-epoch="9" cx="1704.00" cy="275.00" r="10.90" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#83 鼓A 32750ms 音60 通道0 力度99 E9</title></circle>
+<circle class="dot" data-seq="84" data-drum="B" data-beat="66" data-ts="33000" data-channel="1" data-epoch="9" cx="1716.00" cy="515.00" r="10.15" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#84 鼓B 33000ms 音60 通道1 力度80 E9</title></circle>
+<circle class="dot" data-seq="85" data-drum="B" data-beat="66.5" data-ts="33250" data-channel="1" data-epoch="9" cx="1728.00" cy="525.00" r="11.57" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#85 鼓B 33250ms 音60 通道1 力度116 E9</title></circle>
+<circle class="dot" data-seq="86" data-drum="A" data-beat="67.5" data-ts="33750" data-channel="0" data-epoch="9" cx="1752.00" cy="275.00" r="10.82" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#86 鼓A 33750ms 音60 通道0 力度97 E9</title></circle>
+<circle class="dot" data-seq="87" data-drum="B" data-beat="68" data-ts="34000" data-channel="1" data-epoch="9" cx="1764.00" cy="515.00" r="10.07" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#87 鼓B 34000ms 音60 通道1 力度78 E9</title></circle>
+<circle class="dot" data-seq="88" data-drum="A" data-beat="69" data-ts="34500" data-channel="0" data-epoch="9" cx="1788.00" cy="265.00" r="11.49" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#88 鼓A 34500ms 音60 通道0 力度114 E9</title></circle>
+<circle class="dot" data-seq="89" data-drum="A" data-beat="70" data-ts="35000" data-channel="0" data-epoch="9" cx="1812.00" cy="275.00" r="10.74" fill="#e85d4a" stroke="#ffffff" stroke-width="1.6"><title>#89 鼓A 35000ms 音60 通道0 力度95 E9</title></circle>
+<circle class="dot" data-seq="90" data-drum="B" data-beat="71" data-ts="35500" data-channel="1" data-epoch="9" cx="1836.00" cy="515.00" r="9.99" fill="#2fb6c9" stroke="#ffffff" stroke-width="1.6"><title>#90 鼓B 35500ms 音60 通道1 力度76 E9</title></circle>
+<text x="132" y="752" font-size="13" fill="#7a8796">对照方式：reference_check.py 解析本 SVG 全部 data-seq 打点并与 drummer-record.json 逐锤比对；现场实录 live-recording.wav 由独立 Python 合成路径生成。</text>
+</svg>

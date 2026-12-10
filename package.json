@@ -1,0 +1,17 @@
+{
+  "name": "ensemble-stage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "双鼓合奏台：通道-乐器声明映射的逐锤归因、鼓面可视化与独立对照验收",
+  "scripts": {
+    "generate": "node scripts/generate-sample.mjs && python3 -I scripts/make_paper_score.py && python3 -I scripts/make_live_recording.py",
+    "test": "node --test",
+    "accept": "node scripts/acceptance.mjs",
+    "bench": "taskset -c 0,1 node scripts/bench.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

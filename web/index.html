@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23f3e3c8' stroke='%23c9a86a'/%3E%3Ccircle cx='6' cy='7' r='2' fill='%23e85d4a'/%3E%3Ccircle cx='10' cy='9' r='2' fill='%232fb6c9'/%3E%3C/svg%3E">
+<title>合奏台 · 双鼓映射敲击台</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-icon" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="26" r="18" fill="#f3e3c8" stroke="#c9a86a" stroke-width="3"/>
+      <circle cx="24" cy="26" r="18" fill="url(#bg1)"/>
+      <defs><radialGradient id="bg1" cx="42%" cy="38%" r="70%">
+        <stop offset="0%" stop-color="#fff7e8" stop-opacity=".9"/>
+        <stop offset="100%" stop-color="#e7d2ac" stop-opacity=".35"/>
+      </radialGradient></defs>
+      <circle cx="18" cy="22" r="3.4" fill="#e85d4a"/>
+      <circle cx="30" cy="30" r="3.4" fill="#2fb6c9"/>
+    </svg>
+    <div>
+      <h1>合奏台</h1>
+      <p>两支鼓共用音号 60 · 归属只由「当时通道号 × 已生效乐器声明」决定</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span id="badge-status" class="badge badge-muted">未载入流</span>
+    <span id="badge-epoch" class="badge badge-muted">映射纪元 E—</span>
+    <span id="badge-lag" class="badge badge-muted">显示滞后 —</span>
+  </div>
+</header>
+
+<section class="controlbar" aria-label="播放与喂流控制">
+  <button id="btn-play" class="btn btn-primary" type="button">
+    <svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 2.5v11l10-5.5z" fill="currentColor"/></svg>
+    <span id="btn-play-label">实时演出</span>
+  </button>
+  <button id="btn-stop" class="btn" type="button">
+    <svg viewBox="0 0 16 16" width="13" height="13"><rect x="3" y="3" width="10" height="10" rx="1.5" fill="currentColor"/></svg>
+    停止
+  </button>
+  <label class="ctl">速度
+    <select id="speed">
+      <option value="0.5">0.5×</option>
+      <option value="1" selected>1×</option>
+      <option value="1.5">1.5×</option>
+      <option value="2">2×</option>
+    </select>
+  </label>
+  <span class="vsep"></span>
+  <button id="btn-fast" class="btn" type="button">快速载入样例</button>
+  <button id="btn-drip" class="btn btn-accent" type="button">逐字节慢喂（模拟验收）</button>
+  <label class="ctl">字节间隔
+    <input id="drip-ms" type="number" min="0" max="200" step="1" value="2"> ms
+  </label>
+  <label class="btn file-btn" for="file-input">载入 .stream 文件</label>
+  <input id="file-input" type="file" accept=".stream,application/octet-stream" hidden>
+  <span id="feed-progress" class="feed-progress" aria-live="polite"></span>
+</section>
+
+<main>
+  <section class="stage-grid">
+    <article class="drum-card" data-drum="A">
+      <div class="drum-head-wrap">
+        <svg id="head-A" class="drum-svg" viewBox="0 0 200 200" role="img" aria-label="鼓 A 鼓面">
+          <defs>
+            <radialGradient id="headGradA" cx="42%" cy="36%" r="72%">
+              <stop offset="0%" stop-color="#fff6e6"/>
+              <stop offset="70%" stop-color="#f0ddba"/>
+              <stop offset="100%" stop-color="#d9bd8d"/>
+            </radialGradient>
+            <linearGradient id="rimGradA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#8d99a8"/>
+              <stop offset="45%" stop-color="#eef2f6"/>
+              <stop offset="100%" stop-color="#5d6b7c"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="96" fill="url(#rimGradA)"/>
+          <circle class="head-surface" cx="100" cy="100" r="88" fill="url(#headGradA)" stroke="#b8945f" stroke-width="1.5"/>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+          <g id="ripples-A"></g>
+          <text x="100" y="108" text-anchor="middle" class="head-label">鼓 A</text>
+        </svg>
+        <div class="head-flash" id="flash-A"></div>
+      </div>
+      <div class="drum-meta">
+        <h2><span class="dot-chip" style="background:#e85d4a"></span>鼓 A · 低鼓</h2>
+        <div class="bind" id="bind-A">通道配对：等待声明</div>
+        <div class="counters">累计敲击 <b id="count-A">0</b>　最后 #<span id="last-A">—</span>　力度 <span id="vel-A">—</span></div>
+      </div>
+    </article>
+
+    <aside class="mapping-panel">
+      <h3>当前生效的乐器声明</h3>
+      <div id="mapping-table" class="mapping-table"><div class="muted">尚未收到完整声明</div></div>
+      <div id="decl-assembly" class="decl-assembly" hidden>
+        <div class="decl-assembly-label" id="decl-assembly-label"></div>
+        <div class="progress-track"><div class="progress-bar" id="decl-progress-bar"></div></div>
+      </div>
+      <h3>切换与声明日志</h3>
+      <ul id="decl-log" class="log-list"><li class="muted">—</li></ul>
+      <div id="verify-panel" class="verify-panel"></div>
+    </aside>
+
+    <article class="drum-card" data-drum="B">
+      <div class="drum-head-wrap">
+        <svg id="head-B" class="drum-svg" viewBox="0 0 200 200" role="img" aria-label="鼓 B 鼓面">
+          <defs>
+            <radialGradient id="headGradB" cx="42%" cy="36%" r="72%">
+              <stop offset="0%" stop-color="#f2fbff"/>
+              <stop offset="70%" stop-color="#d7ecf2"/>
+              <stop offset="100%" stop-color="#a9cfda"/>
+            </radialGradient>
+            <linearGradient id="rimGradB" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#8d99a8"/>
+              <stop offset="45%" stop-color="#eef2f6"/>
+              <stop offset="100%" stop-color="#5d6b7c"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="96" fill="url(#rimGradB)"/>
+          <circle class="head-surface" cx="100" cy="100" r="88" fill="url(#headGradB)" stroke="#6fa9b8" stroke-width="1.5"/>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+          <g id="ripples-B"></g>
+          <text x="100" y="108" text-anchor="middle" class="head-label">鼓 B</text>
+        </svg>
+        <div class="head-flash" id="flash-B"></div>
+      </div>
+      <div class="drum-meta">
+        <h2><span class="dot-chip" style="background:#2fb6c9"></span>鼓 B · 高鼓</h2>
+        <div class="bind" id="bind-B">通道配对：等待声明</div>
+        <div class="counters">累计敲击 <b id="count-B">0</b>　最后 #<span id="last-B">—</span>　力度 <span id="vel-B">—</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="score-section">
+    <div class="section-head">
+      <h2>拍格纸谱 · 引擎归因时间轴</h2>
+      <div class="legend">
+        <span><i class="lg-dot" style="background:#e85d4a"></i>鼓 A</span>
+        <span><i class="lg-dot" style="background:#2fb6c9"></i>鼓 B</span>
+        <span><i class="lg-line"></i>切换边界 S1–S8</span>
+        <span class="muted">点击圆点可单听该锤</span>
+      </div>
+    </div>
+    <div id="score-scroll" class="score-scroll">
+      <div id="score-inner" class="score-inner">
+        <svg id="score-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div id="playhead" class="playhead" hidden></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom-grid">
+    <div class="tracks-panel card">
+      <h2>可单独听的鼓轨（按生效映射填充）</h2>
+      <div class="audio-row">
+        <span class="audio-name" style="color:#e85d4a">鼓 A 轨</span>
+        <audio controls preload="none" src="/data/tracks/drum-A.wav"></audio>
+      </div>
+      <div class="audio-row">
+        <span class="audio-name" style="color:#2fb6c9">鼓 B 轨</span>
+        <audio controls preload="none" src="/data/tracks/drum-B.wav"></audio>
+      </div>
+      <div class="audio-row">
+        <span class="audio-name" style="color:#d99a2b">现场实录</span>
+        <audio controls preload="none" src="/data/live-recording.wav"></audio>
+      </div>
+      <div class="artifact-links">
+        <a href="/data/paper-score.svg" target="_blank" rel="noopener">纸谱打点 SVG</a>
+        <a href="/data/drummer-record.json" target="_blank" rel="noopener">鼓手记录 JSON</a>
+        <a href="/data/reference-check.json" target="_blank" rel="noopener">独立对照报告</a>
+      </div>
+    </div>
+
+    <div class="event-panel card">
+      <h2>90 锤归属明细 <span class="muted" id="table-count"></span></h2>
+      <div class="table-scroll">
+        <table id="hit-table">
+          <thead><tr>
+            <th>#</th><th>时标 ms</th><th>拍格</th><th>音号</th><th>通道</th><th>力度</th><th>归属</th><th>映射</th>
+          </tr></thead>
+          <tbody id="hit-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <span>合奏台 · 零依赖 ESM 核心（protocol / engine / stage-view / audio-synth）· 验收：<code>npm run acceptance</code></span>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
