@@ -1,0 +1,923 @@
+{
+  "format": "tight-transitions/v1",
+  "count": 18,
+  "gapMs": 1000,
+  "gapBars": 2,
+  "beatMs": 500,
+  "markerEarliestMs": 4000,
+  "futureHitMs": 4300,
+  "s2NeededAtMs": 4500,
+  "conflictFragments": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17
+  ],
+  "fixtures": [
+    {
+      "id": 0,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 0,
+        "lastHit": {
+          "A": 3500,
+          "B": 3500
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1000,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-00.stream",
+        "s2": "hit-S2-00.stream",
+        "ctrl": "ctrl-00.stream"
+      }
+    },
+    {
+      "id": 1,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 1,
+        "lastHit": {
+          "A": 3450,
+          "B": 3300
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1001,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9010,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-01.stream",
+        "s2": "hit-S2-01.stream",
+        "ctrl": "ctrl-01.stream"
+      }
+    },
+    {
+      "id": 2,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 2,
+        "lastHit": {
+          "A": 3400,
+          "B": 3350
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1002,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9020,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-02.stream",
+        "s2": "hit-S2-02.stream",
+        "ctrl": "ctrl-02.stream"
+      }
+    },
+    {
+      "id": 3,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 3,
+        "lastHit": {
+          "A": 3350,
+          "B": 3400
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1003,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-03.stream",
+        "s2": "hit-S2-03.stream",
+        "ctrl": "ctrl-03.stream"
+      }
+    },
+    {
+      "id": 4,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 4,
+        "lastHit": {
+          "A": 3500,
+          "B": 3450
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1004,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9040,
+          "tsMs": 4300
+        },
+        {
+          "drum": "B",
+          "seq": 9041,
+          "tsMs": 4400
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": true
+      },
+      "files": {
+        "s1": "hit-S1-04.stream",
+        "s2": "hit-S2-04.stream",
+        "ctrl": "ctrl-04.stream"
+      }
+    },
+    {
+      "id": 5,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 5,
+        "lastHit": {
+          "A": 3450,
+          "B": 3500
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1005,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9050,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-05.stream",
+        "s2": "hit-S2-05.stream",
+        "ctrl": "ctrl-05.stream"
+      }
+    },
+    {
+      "id": 6,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 6,
+        "lastHit": {
+          "A": 3400,
+          "B": 3300
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1006,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-06.stream",
+        "s2": "hit-S2-06.stream",
+        "ctrl": "ctrl-06.stream"
+      }
+    },
+    {
+      "id": 7,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 7,
+        "lastHit": {
+          "A": 3350,
+          "B": 3350
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1007,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9070,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-07.stream",
+        "s2": "hit-S2-07.stream",
+        "ctrl": "ctrl-07.stream"
+      }
+    },
+    {
+      "id": 8,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 8,
+        "lastHit": {
+          "A": 3500,
+          "B": 3400
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1008,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9080,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-08.stream",
+        "s2": "hit-S2-08.stream",
+        "ctrl": "ctrl-08.stream"
+      }
+    },
+    {
+      "id": 9,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 9,
+        "lastHit": {
+          "A": 3450,
+          "B": 3450
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1009,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-09.stream",
+        "s2": "hit-S2-09.stream",
+        "ctrl": "ctrl-09.stream"
+      }
+    },
+    {
+      "id": 10,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 10,
+        "lastHit": {
+          "A": 3400,
+          "B": 3500
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1010,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9100,
+          "tsMs": 4300
+        },
+        {
+          "drum": "B",
+          "seq": 9101,
+          "tsMs": 4400
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": true
+      },
+      "files": {
+        "s1": "hit-S1-10.stream",
+        "s2": "hit-S2-10.stream",
+        "ctrl": "ctrl-10.stream"
+      }
+    },
+    {
+      "id": 11,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 11,
+        "lastHit": {
+          "A": 3350,
+          "B": 3300
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1011,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9110,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-11.stream",
+        "s2": "hit-S2-11.stream",
+        "ctrl": "ctrl-11.stream"
+      }
+    },
+    {
+      "id": 12,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 12,
+        "lastHit": {
+          "A": 3500,
+          "B": 3350
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1012,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-12.stream",
+        "s2": "hit-S2-12.stream",
+        "ctrl": "ctrl-12.stream"
+      }
+    },
+    {
+      "id": 13,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 13,
+        "lastHit": {
+          "A": 3450,
+          "B": 3400
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1013,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9130,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-13.stream",
+        "s2": "hit-S2-13.stream",
+        "ctrl": "ctrl-13.stream"
+      }
+    },
+    {
+      "id": 14,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 14,
+        "lastHit": {
+          "A": 3400,
+          "B": 3450
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1014,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9140,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-14.stream",
+        "s2": "hit-S2-14.stream",
+        "ctrl": "ctrl-14.stream"
+      }
+    },
+    {
+      "id": 15,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 15,
+        "lastHit": {
+          "A": 3350,
+          "B": 3500
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1015,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [],
+      "conflict": {
+        "A": false,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-15.stream",
+        "s2": "hit-S2-15.stream",
+        "ctrl": "ctrl-15.stream"
+      }
+    },
+    {
+      "id": 16,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 16,
+        "lastHit": {
+          "A": 3500,
+          "B": 3300
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1016,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9160,
+          "tsMs": 4300
+        },
+        {
+          "drum": "B",
+          "seq": 9161,
+          "tsMs": 4400
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": true
+      },
+      "files": {
+        "s1": "hit-S1-16.stream",
+        "s2": "hit-S2-16.stream",
+        "ctrl": "ctrl-16.stream"
+      }
+    },
+    {
+      "id": 17,
+      "bpm": 120,
+      "beatMs": 500,
+      "gapMs": 1000,
+      "session1": {
+        "sessionId": 17,
+        "lastHit": {
+          "A": 3450,
+          "B": 3350
+        },
+        "markers": [
+          {
+            "drum": "A",
+            "seq": 1,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          },
+          {
+            "drum": "B",
+            "seq": 2,
+            "issuedAtMs": 3600,
+            "earliestRemoveMs": 4000
+          }
+        ]
+      },
+      "session2": {
+        "sessionId": 1017,
+        "neededAtMs": 4500,
+        "drums": [
+          "A",
+          "B"
+        ]
+      },
+      "futureHits": [
+        {
+          "drum": "A",
+          "seq": 9170,
+          "tsMs": 4300
+        }
+      ],
+      "conflict": {
+        "A": true,
+        "B": false
+      },
+      "files": {
+        "s1": "hit-S1-17.stream",
+        "s2": "hit-S2-17.stream",
+        "ctrl": "ctrl-17.stream"
+      }
+    }
+  ]
+}

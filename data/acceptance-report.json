@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T21:47:41.525Z",
+  "generatedAt": "2026-12-11T02:20:05.518Z",
   "root": "/workspace",
-  "totalSteps": 8,
-  "passed": 8,
+  "totalSteps": 11,
+  "passed": 11,
   "failed": 0,
   "allPass": true,
   "steps": [
@@ -10,7 +10,7 @@
       "id": "00-generate",
       "title": "重新生成样例流、鼓手记录与分鼓 WAV",
       "pass": true,
-      "durationMs": 2647.5,
+      "durationMs": 2089.1,
       "detail": {
         "streamBytes": 2568
       }
@@ -19,9 +19,9 @@
       "id": "01-unit-tests",
       "title": "node:test 单元测试全部通过",
       "pass": true,
-      "durationMs": 426.5,
+      "durationMs": 391.9,
       "detail": {
-        "pass": 9,
+        "pass": 25,
         "fail": 0
       }
     },
@@ -29,7 +29,7 @@
       "id": "02-slow-byte-feed",
       "title": "逐字节慢喂：换鼓时机精确、90 锤丝毫不差、双锤与旧声明正确",
       "pass": true,
-      "durationMs": 9.5,
+      "durationMs": 7.4,
       "detail": {
         "transitions": [
           {
@@ -82,7 +82,7 @@
       "id": "03-chunk-consistency",
       "title": "整段快喂与随机分块喂入的归因签名一致",
       "pass": true,
-      "durationMs": 1,
+      "durationMs": 0.8,
       "detail": {
         "chunks": "random sizes",
         "signatureLines": 90
@@ -92,7 +92,7 @@
       "id": "04-late-old-declaration",
       "title": "S1 旧声明在终态后逐字节重放：全程不换鼓",
       "pass": true,
-      "durationMs": 0.4,
+      "durationMs": 0.2,
       "detail": {
         "replayBytes": 24,
         "epochKept": 9,
@@ -107,18 +107,18 @@
       "id": "05-http-api",
       "title": "HTTP 服务：/api/analyze?compare=1 全对，页面与音频/纸谱可访问",
       "pass": true,
-      "durationMs": 75.6,
+      "durationMs": 44.5,
       "detail": {
-        "port": 40469,
+        "port": 43543,
         "comparison": "90/90 matched",
-        "staticChecks": 8
+        "staticChecks": 11
       }
     },
     {
       "id": "06-independent-reference",
       "title": "Python 独立对照：纸谱打点 + 现场实录 + 分鼓轨",
       "pass": true,
-      "durationMs": 22703.5,
+      "durationMs": 20172.1,
       "detail": {
         "paperDots": 90,
         "liveMatched": "90/90",
@@ -130,15 +130,67 @@
       "id": "07-dual-core-performance",
       "title": "taskset 双核：≥3 MiB/s 稳接，显示滞后 ≤2 拍格",
       "pass": true,
-      "durationMs": 6431.1,
+      "durationMs": 6144.9,
       "detail": {
         "cpusAllowed": "0-1",
-        "throughputMinMiBps": 16.83,
-        "throughputMedianMiBps": 18.94,
+        "throughputMinMiBps": 20.75,
+        "throughputMedianMiBps": 27.87,
         "loadAchievedMiBps": 3,
-        "lagMaxMs": 44.43,
-        "lagCellsMax": 0.089,
+        "lagMaxMs": 24.14,
+        "lagCellsMax": 0.048,
         "limitCells": 2
+      }
+    },
+    {
+      "id": "08-tight-transitions",
+      "title": "18 个 2 小节急转场：乱切穿插离台清单一致、搬运起点不撞最后一击",
+      "pass": true,
+      "durationMs": 22.5,
+      "detail": {
+        "fragments": 18,
+        "conflictFragments": 12,
+        "overlapViolations": 0,
+        "feedPaths": [
+          "whole",
+          "byte-drip",
+          "interleaved"
+        ]
+      }
+    },
+    {
+      "id": "09-setup-policies",
+      "title": "两路凭据下早撤/等待/换鼓三种装台结果对照",
+      "pass": true,
+      "durationMs": 0.6,
+      "detail": {
+        "fragment": 1,
+        "early": [
+          "A:missing",
+          "B:ready-on-time"
+        ],
+        "wait": [
+          "A:ready-on-time",
+          "B:ready-on-time"
+        ],
+        "swap": [
+          "A:spare-substituted",
+          "B:ready-on-time"
+        ],
+        "noMarkerEntries": 0
+      }
+    },
+    {
+      "id": "10-reorder-bench",
+      "title": "四核 60 场临时改序：800ms 内重排、签领鼓都有接手人",
+      "pass": true,
+      "durationMs": 228.6,
+      "detail": {
+        "shows": 60,
+        "workers": 4,
+        "maxParallelMs": 40.82,
+        "budgetMs": 800,
+        "assignmentsPerRound": 120,
+        "cpusAllowed": "0-3"
       }
     }
   ]

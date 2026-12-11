@@ -23,6 +23,11 @@ export const FrameType = Object.freeze({
   SWITCH_CLOSE: 0x21,
   HIT: 0x30,
   STREAM_END: 0x3f,
+  // 换鼓排班两路凭据：
+  //   REMOVE_MARKER 走“撤场签核路”：舞台监督签发的离台许可
+  //   FUTURE_HIT    走“鼓谱追加路”：急转场时追加的未来一锤
+  REMOVE_MARKER: 0x40,
+  FUTURE_HIT: 0x41,
 });
 
 export const DrumId = Object.freeze({ A: 1, B: 2 });
@@ -194,6 +199,62 @@ export function encodeStreamEnd({ totalHits }) {
 
 export function decodeStreamEnd(p) {
   return { totalHits: new Reader(p).u32() };
+}
+
+// REMOVE_MARKER（撤场签）：sessionId u32, seq u32, drum u8, issuedAtMs u32,
+//   earliestRemoveMs u32, carrierLen u8, carrier 名称字节
+// 只承载“许可在 earliestRemoveMs 之后撤某面鼓”，不承载任何击打事实；
+// 鼓能不能撤的另一半凭据（最后一击）仍只来自 HIT 流。
+export function encodeRemoveMarker(m) {
+  const w = new Writer(24);
+  w.u32(m.sessionId);
+  w.u32(m.seq);
+  w.u8(m.drum);
+  w.u32(Math.round(m.issuedAtMs));
+  w.u32(Math.round(m.earliestRemoveMs));
+  const name = new TextEncoder().encode(m.carrier ?? '');
+  w.u8(name.length);
+  w.bytes(name);
+  return encodeFrame(FrameType.REMOVE_MARKER, w.result());
+}
+
+export function decodeRemoveMarker(p) {
+  const r = new Reader(p);
+  const sessionId = r.u32();
+  const seq = r.u32();
+  const drum = r.u8();
+  const issuedAtMs = r.u32();
+  const earliestRemoveMs = r.u32();
+  const nameLen = r.u8();
+  const carrier = new TextDecoder().decode(r.take(nameLen));
+  return { sessionId, seq, drum, issuedAtMs, earliestRemoveMs, carrier };
+}
+
+// FUTURE_HIT（追加未来一锤）：与 HIT 同体，另带 sessionId u32 前缀。
+// 它走鼓谱追加路：在撤场签已签发之后到达，宣告这面鼓之后还有一锤。
+export function encodeFutureHit(f) {
+  const w = new Writer(20);
+  w.u32(f.sessionId);
+  w.u32(f.seq);
+  w.u32(f.tsMs);
+  w.u8(f.note);
+  w.u8(f.channel);
+  w.u8(f.velocity);
+  w.u8(f.flags ?? 0);
+  return encodeFrame(FrameType.FUTURE_HIT, w.result());
+}
+
+export function decodeFutureHit(p) {
+  const r = new Reader(p);
+  return {
+    sessionId: r.u32(),
+    seq: r.u32(),
+    tsMs: r.u32(),
+    note: r.u8(),
+    channel: r.u8(),
+    velocity: r.u8(),
+    flags: r.u8(),
+  };
 }
 
 // ---- 增量分帧解析器（头指针队列，避免逐帧复制剩余缓冲的 O(n²)） ----------

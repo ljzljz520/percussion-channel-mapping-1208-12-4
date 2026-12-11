@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-11T02:20:05.515Z",
+  "platform": {
+    "cpusVisible": 10,
+    "cpusAllowed": "0-3",
+    "node": "v22.23.4"
+  },
+  "target": {
+    "shows": 60,
+    "workers": 4,
+    "budgetMs": 800
+  },
+  "orderChanged": true,
+  "orderPreview": [
+    39,
+    30,
+    37,
+    10,
+    42,
+    6,
+    11,
+    7,
+    20,
+    2,
+    17,
+    15
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "parallelMs": 40.29,
+      "referenceMs": 2.2,
+      "assignments": 120,
+      "claimViolations": 0,
+      "matchesReference": true,
+      "handoffTraceable": true,
+      "withinBudget": true
+    },
+    {
+      "round": 2,
+      "parallelMs": 40.82,
+      "referenceMs": 1.07,
+      "assignments": 120,
+      "claimViolations": 0,
+      "matchesReference": true,
+      "handoffTraceable": true,
+      "withinBudget": true
+    },
+    {
+      "round": 3,
+      "parallelMs": 37.88,
+      "referenceMs": 0.7,
+      "assignments": 120,
+      "claimViolations": 0,
+      "matchesReference": true,
+      "handoffTraceable": true,
+      "withinBudget": true
+    },
+    {
+      "round": 4,
+      "parallelMs": 40.04,
+      "referenceMs": 0.8,
+      "assignments": 120,
+      "claimViolations": 0,
+      "matchesReference": true,
+      "handoffTraceable": true,
+      "withinBudget": true
+    },
+    {
+      "round": 5,
+      "parallelMs": 36.62,
+      "referenceMs": 0.73,
+      "assignments": 120,
+      "claimViolations": 0,
+      "matchesReference": true,
+      "handoffTraceable": true,
+      "withinBudget": true
+    }
+  ],
+  "maxParallelMs": 40.82,
+  "pass": true
+}

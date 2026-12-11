@@ -11,6 +11,9 @@
 //   5. 启动 HTTP 服务，核验 /api/analyze?compare=1 与静态产物
 //   6. Python 独立对照器（纸谱 SVG 打点 + 现场实录 + 分鼓轨）
 //   7. taskset 双核下 3 MiB/s 吞吐与 ≤2 拍格滞后基准
+//   8. 18 个 2 小节急转场片段：逐字节/穿插多路喂入离台清单一致，搬运起点不撞最后一击
+//   9. 撤场签+追加未来锤两路凭据：早撤/等待/换鼓的装台结果对照
+//  10. 四核 60 场改序重排：800ms 预算、并行结果与单线程一致、签领链全可追溯
 // 结果写入 data/acceptance-report.json，任一失败退出码 1。
 
 import { spawnSync } from 'node:child_process';
@@ -19,6 +22,14 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FrameParser, FrameType, decodeDeclaration, decodeSwitchMarker } from '../src/protocol.mjs';
 import { EnsembleEngine, analyzeBytes } from '../src/engine.mjs';
+import {
+  MuxFeeder,
+  removalSignature,
+  buildScheduleManifest,
+  verifyClaimChain,
+  simulateStageSetup,
+  REMOVE_STRATEGIES,
+} from '../src/schedule.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -123,6 +134,7 @@ async function main() {
   // 0. 产物生成 -------------------------------------------------------------
   step('00-generate', '重新生成样例流、鼓手记录与分鼓 WAV', () => {
     runCmd(process.execPath, ['scripts/generate-sample.mjs'], { inherit: true });
+    runCmd(process.execPath, ['scripts/generate-transitions.mjs'], { inherit: true });
     runCmd('python3', ['scripts/make_paper_score.py'], { python: true, inherit: true });
     runCmd('python3', ['scripts/make_live_recording.py'], { python: true, inherit: true });
     if (!existsSync(STREAM) || !existsSync(RECORD)) throw new Error('generated artifacts missing');
@@ -253,13 +265,16 @@ async function main() {
         throw new Error(`server comparison ${analysis.comparison.matched}/90 mismatches=${analysis.comparison.mismatches.length}`);
       }
       const checks = [
-        ['/', 'text/html', (t) => t.includes('合奏台')],
+        ['/', 'text/html', (t) => t.includes('合奏台') && t.includes('换鼓排班表')],
         ['/app.js', 'text/javascript', (t) => t.includes('TimelineScheduler')],
+        ['/schedule-panel.js', 'text/javascript', (t) => t.includes('buildScheduleManifest') && t.includes('MuxFeeder')],
+        ['/src/schedule.mjs', 'text/javascript', (t) => t.includes('SessionSchedule') && t.includes('REMOVE_STRATEGIES')],
         ['/src/engine.mjs', 'text/javascript', (t) => t.includes('EnsembleEngine')],
-        ['/styles.css', 'text/css', (t) => t.includes('drum-head-wrap')],
+        ['/styles.css', 'text/css', (t) => t.includes('drum-head-wrap') && t.includes('schedule-grid')],
         ['/data/paper-score.svg', 'image/svg+xml', (t) => t.includes('data-seq')],
         ['/data/drummer-record.json', 'application/json', (t) => JSON.parse(t).totalHits === 90],
         ['/data/reference-check.json', 'application/json', (t) => JSON.parse(t).ok === true],
+        ['/data/transitions/index.json', 'application/json', (t) => JSON.parse(t).count === 18],
       ];
       for (const [path, ctype, test] of checks) {
         const r = await fetch(`${base}${path}`);
@@ -311,6 +326,135 @@ async function main() {
       lagMaxMs: bench.lagUnderLoad.lag.maxMs,
       lagCellsMax: bench.lagUnderLoad.lag.cellsMax,
       limitCells: 2,
+    };
+  });
+
+  // 8. 急转场 18 片段：乱拆/穿插一致性 + 搬运起点不撞最后一击 -------------------
+  step('08-tight-transitions', '18 个 2 小节急转场：乱切穿插离台清单一致、搬运起点不撞最后一击', () => {
+    const tdir = join(DATA, 'transitions');
+    const index = JSON.parse(readFileSync(join(tdir, 'index.json'), 'utf8'));
+    if (index.fixtures.length !== 18) throw new Error(`expected 18 fragments, got ${index.fixtures.length}`);
+    if (index.gapMs !== 1000 || index.gapBars !== 2) throw new Error('transition gap must be 2 bars / 1000ms');
+    const read = (name) => readFileSync(join(tdir, name));
+    let overlapViolations = 0;
+    let conflictChecked = 0;
+    for (const fx of index.fixtures) {
+      // 参考：整段独立读完
+      const ref = new MuxFeeder();
+      ref.push(fx.session1.sessionId, read(fx.files.s1));
+      ref.push(fx.session1.sessionId, read(fx.files.ctrl));
+      const refSession = ref.get(fx.session1.sessionId);
+
+      // 慢喂：鼓谱路与凭据路都逐字节切
+      const slow = new MuxFeeder();
+      for (const b of [read(fx.files.s1), read(fx.files.ctrl)]) {
+        for (let i = 0; i < b.length; i++) slow.push(fx.session1.sessionId, b.subarray(i, i + 1));
+      }
+      const slowSession = slow.get(fx.session1.sessionId);
+
+      // 穿插：与另一片段的两路字节随机小块交替喂入同一个 MuxFeeder
+      const other = index.fixtures[(fx.id + 7) % index.fixtures.length];
+      const mix = new MuxFeeder();
+      let seed = 99000 + fx.id * 31;
+      const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+      const streams = [
+        { key: fx.session1.sessionId, bufs: [read(fx.files.s1), read(fx.files.ctrl)] },
+        { key: other.session1.sessionId, bufs: [read(other.files.s1), read(other.files.ctrl)] },
+      ];
+      const curs = streams.map((s) => ({ s, p: 0, off: 0 }));
+      let open = curs.length;
+      while (open > 0) {
+        for (const c of curs) {
+          if (c.p >= c.s.bufs.length) continue;
+          const buf = c.s.bufs[c.p];
+          const n = 1 + Math.floor(rand() * 11);
+          mix.push(c.s.key, buf.subarray(c.off, Math.min(buf.length, c.off + n)));
+          c.off += n;
+          if (c.off >= buf.length) { c.p++; c.off = 0; }
+          if (c.p >= c.s.bufs.length) open--;
+        }
+      }
+      const mixSession = mix.get(fx.session1.sessionId);
+
+      for (const strategy of ['early', 'wait', 'swap']) {
+        const sig = removalSignature(refSession, { strategy });
+        if (removalSignature(slowSession, { strategy }) !== sig) throw new Error(`fx ${fx.id} slow-feed drift (${strategy})`);
+        if (removalSignature(mixSession, { strategy }) !== sig) throw new Error(`fx ${fx.id} interleaved drift (${strategy})`);
+      }
+      for (const item of refSession.removalList({ strategy: REMOVE_STRATEGIES.WAIT })) {
+        if (item.removable && item.removeAtMs <= item.lastHit.tsMs) overlapViolations++;
+      }
+      if (fx.futureHits.length > 0) {
+        conflictChecked++;
+        const early = refSession.removalList({ strategy: REMOVE_STRATEGIES.EARLY });
+        const wait = refSession.removalList({ strategy: REMOVE_STRATEGIES.WAIT });
+        const swap = refSession.removalList({ strategy: REMOVE_STRATEGIES.SWAP });
+        for (const fh of fx.futureHits) {
+          const ch = fh.drum === 'A' ? 1 : 2;
+          if (early.find((r) => r.channel === ch).removable) throw new Error(`fx ${fx.id} early removal must be rejected for drum ${fh.drum}`);
+          const w = wait.find((r) => r.channel === ch);
+          if (!(w.removable && w.removeAtMs > fh.tsMs)) throw new Error(`fx ${fx.id} wait must postpone past future hit`);
+          const sp = swap.find((r) => r.channel === ch);
+          if (!(sp.removable && sp.removeAtMs === fx.session1.markers.find((m) => m.drum === fh.drum).earliestRemoveMs)) {
+            throw new Error(`fx ${fx.id} swap must keep signed window`);
+          }
+        }
+      }
+    }
+    if (overlapViolations !== 0) throw new Error(`${overlapViolations} assignments overlap the last hit`);
+    return { fragments: 18, conflictFragments: conflictChecked, overlapViolations: 0, feedPaths: ['whole', 'byte-drip', 'interleaved'] };
+  });
+
+  // 9. 两路凭据装台对照：早撤/等待/换鼓的真实装台结果 --------------------------
+  step('09-setup-policies', '两路凭据下早撤/等待/换鼓三种装台结果对照', () => {
+    const tdir = join(DATA, 'transitions');
+    const index = JSON.parse(readFileSync(join(tdir, 'index.json'), 'utf8'));
+    const fx = index.fixtures.find((f) => f.futureHits.some((h) => h.drum === 'A') && !f.futureHits.some((h) => h.drum === 'B'));
+    if (!fx) throw new Error('need a single-drum conflict fragment');
+    const mux = new MuxFeeder();
+    mux.push(fx.session1.sessionId, readFileSync(join(tdir, fx.files.s1)));
+    mux.push(fx.session1.sessionId, readFileSync(join(tdir, fx.files.ctrl)));
+    const session = mux.get(fx.session1.sessionId);
+    const demand = [{ channel: 1, neededAtMs: fx.session2.neededAtMs }, { channel: 2, neededAtMs: fx.session2.neededAtMs }];
+
+    const early = simulateStageSetup(session.removalList({ strategy: REMOVE_STRATEGIES.EARLY }), demand, { inventory: 0 });
+    const wait = simulateStageSetup(session.removalList({ strategy: REMOVE_STRATEGIES.WAIT }), demand, { inventory: 0 });
+    const swap = simulateStageSetup(session.removalList({ strategy: REMOVE_STRATEGIES.SWAP }), demand, { inventory: 1 });
+    if (early.ok) throw new Error('early removal without spare must fail stage setup');
+    if (!wait.ok || wait.results.some((r) => r.outcome !== 'ready-on-time')) throw new Error('wait policy must stage on time');
+    if (!swap.ok || swap.spareUsed !== 1) throw new Error('swap policy must consume exactly one spare');
+
+    // 无凭据不得撤场
+    const noMarker = session.removalList({ strategy: REMOVE_STRATEGIES.WAIT }).filter((r) => r.status === 'no-marker');
+    return {
+      fragment: fx.id,
+      early: early.results.map((r) => `${r.drum}:${r.outcome}`),
+      wait: wait.results.map((r) => `${r.drum}:${r.outcome}`),
+      swap: swap.results.map((r) => `${r.drum}:${r.outcome}`),
+      noMarkerEntries: noMarker.length,
+    };
+  });
+
+  // 10. 四核 60 场改序重排：800ms 内完成且签领链可追溯 -------------------------
+  step('10-reorder-bench', '四核 60 场临时改序：800ms 内重排、签领鼓都有接手人', () => {
+    const hasTaskset = spawnSync('taskset', ['--version'], { encoding: 'utf8' }).status === 0;
+    const report = join(DATA, 'reorder-report.json');
+    const args = ['scripts/bench-reorder.mjs', '--json', report];
+    if (hasTaskset) runCmd('taskset', ['-c', '0,1,2,3', process.execPath, ...args]);
+    else runCmd(process.execPath, args);
+    const bench = JSON.parse(readFileSync(report, 'utf8'));
+    if (!bench.pass) throw new Error('reorder benchmark reported failure');
+    if (bench.maxParallelMs > 800) throw new Error(`reorder ${bench.maxParallelMs}ms exceeds 800ms budget`);
+    if (bench.rounds.some((r) => r.claimViolations !== 0 || !r.handoffTraceable || !r.matchesReference)) {
+      throw new Error('claim chain or parallel-reference mismatch in reorder rounds');
+    }
+    return {
+      shows: bench.target.shows,
+      workers: bench.target.workers,
+      maxParallelMs: bench.maxParallelMs,
+      budgetMs: bench.target.budgetMs,
+      assignmentsPerRound: bench.rounds[0].assignments,
+      cpusAllowed: bench.platform.cpusAllowed,
     };
   });
 

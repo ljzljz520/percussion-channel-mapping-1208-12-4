@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:47:41.476Z",
+  "generatedAt": "2026-12-11T02:20:05.210Z",
   "platform": {
     "cpusVisible": 10,
     "cpusAllowed": "0-1",
@@ -19,45 +19,45 @@
         "bytes": 3145736,
         "frames": 142988,
         "hits": 142988,
-        "elapsedMs": 178.225,
-        "mibPerSec": 16.83,
+        "elapsedMs": 144.581,
+        "mibPerSec": 20.75,
         "parserErrors": 0
       },
       {
         "bytes": 3145736,
         "frames": 142988,
         "hits": 142988,
-        "elapsedMs": 158.368,
-        "mibPerSec": 18.94,
+        "elapsedMs": 113.498,
+        "mibPerSec": 26.43,
         "parserErrors": 0
       },
       {
         "bytes": 3145736,
         "frames": 142988,
         "hits": 142988,
-        "elapsedMs": 123.034,
-        "mibPerSec": 24.38,
+        "elapsedMs": 99.989,
+        "mibPerSec": 30,
         "parserErrors": 0
       },
       {
         "bytes": 3145736,
         "frames": 142988,
         "hits": 142988,
-        "elapsedMs": 173.538,
-        "mibPerSec": 17.29,
+        "elapsedMs": 107.66,
+        "mibPerSec": 27.87,
         "parserErrors": 0
       },
       {
         "bytes": 3145736,
         "frames": 142988,
         "hits": 142988,
-        "elapsedMs": 156.918,
-        "mibPerSec": 19.12,
+        "elapsedMs": 98.313,
+        "mibPerSec": 30.51,
         "parserErrors": 0
       }
     ],
-    "minMibPerSec": 16.83,
-    "medianMibPerSec": 18.94,
+    "minMibPerSec": 20.75,
+    "medianMibPerSec": 27.87,
     "pass": true
   },
   "lagUnderLoad": {
@@ -65,12 +65,12 @@
     "events": 201,
     "dispatches": 201,
     "lag": {
-      "maxMs": 44.43,
-      "avgMs": 2.75,
-      "p95Ms": 11.29,
-      "p99Ms": 33.51,
+      "maxMs": 24.14,
+      "avgMs": 2.59,
+      "p95Ms": 7.92,
+      "p99Ms": 15.23,
       "limitMs": 1000,
-      "cellsMax": 0.089,
+      "cellsMax": 0.048,
       "pass": true
     },
     "load": {

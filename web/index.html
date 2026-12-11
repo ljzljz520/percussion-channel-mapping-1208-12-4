@@ -153,6 +153,58 @@
     </div>
   </section>
 
+  <section class="schedule-section card" id="schedule-section">
+    <div class="section-head">
+      <h2>换鼓排班表 · 舞台监督调度台</h2>
+      <div class="legend">
+        <span><i class="lg-dot" style="background:#46c98b"></i>可撤场</span>
+        <span><i class="lg-dot" style="background:#d99a2b"></i>等待未来锤</span>
+        <span><i class="lg-dot" style="background:#ef5b6b"></i>早撤被拒</span>
+        <span class="muted">凭据 = 鼓谱最后一击 + 撤场签（两路齐备）</span>
+      </div>
+    </div>
+    <div class="schedule-controls">
+      <label class="ctl">急转场片段
+        <select id="sched-fragment"></select>
+      </label>
+      <label class="ctl">场次
+        <select id="sched-session">
+          <option value="1">场次 1（撤场方）</option>
+          <option value="2">场次 2（接台方）</option>
+        </select>
+      </label>
+      <label class="ctl">撤场策略
+        <select id="sched-strategy">
+          <option value="early">早撤（按签窗口）</option>
+          <option value="wait" selected>等待（未来锤后撤）</option>
+          <option value="swap">换鼓（备用鼓顶替）</option>
+        </select>
+      </label>
+      <label class="ctl">备用鼓
+        <input id="sched-spares" type="number" min="0" max="6" step="1" value="1"> 面
+      </label>
+      <button id="sched-reload" class="btn" type="button">重新载入夹具</button>
+      <span id="sched-status" class="feed-progress" aria-live="polite"></span>
+    </div>
+    <div class="schedule-grid">
+      <div class="sched-table-wrap">
+        <table id="sched-table">
+          <thead><tr>
+            <th>鼓</th><th>最后一击</th><th>撤场签窗口</th><th>追加未来锤</th>
+            <th>判定</th><th>可撤时刻</th><th>搬运员</th><th>签领号</th>
+          </tr></thead>
+          <tbody id="sched-tbody"></tbody>
+        </table>
+      </div>
+      <div class="sched-side">
+        <h3>下一场装台结果</h3>
+        <div id="sched-setup" class="setup-list"></div>
+        <h3>签领交接链</h3>
+        <div id="sched-handoff" class="handoff-list"></div>
+      </div>
+    </div>
+  </section>
+
   <section class="bottom-grid">
     <div class="tracks-panel card">
       <h2>可单独听的鼓轨（按生效映射填充）</h2>
@@ -194,5 +246,6 @@
 </footer>
 
 <script type="module" src="/app.js"></script>
+<script type="module" src="/schedule-panel.js"></script>
 </body>
 </html>
